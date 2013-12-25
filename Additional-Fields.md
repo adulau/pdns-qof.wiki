@@ -1,6 +1,6 @@
 If passive dns software developers require new extension, the registration of additional field is done on this page (fetch, modify and pull). The additional fields requested will be reviewed before being merged.
 
-The registration process is the following the recommendation from [RFC6648](tools.ietf.org/search/rfc6648).
+The registration process follows the recommendations from [RFC6648](tools.ietf.org/search/rfc6648) regarding extension registration.
 
 Additional Field name  | Description | Requester
 -----------------------|-------------|----------

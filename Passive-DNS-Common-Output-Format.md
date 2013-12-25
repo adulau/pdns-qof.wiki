@@ -1,0 +1,1 @@
+* [[Additional-Fields]] available in the Passive DNS Common Output Format. Request for additional fields can be done on that page too.
